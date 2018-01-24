@@ -1,3 +1,1 @@
-Heat captures:
-
-![test](Images/wiring.png)
+Wiki pages go here...
