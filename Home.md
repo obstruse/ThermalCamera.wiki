@@ -1,3 +1,3 @@
 Heat captures:
 
-![](Images/wiring.png)
+![test](Images/wiring.png)
